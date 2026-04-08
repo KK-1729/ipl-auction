@@ -46,75 +46,51 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+  --color-gold: var(--gold);
+  --color-gold-foreground: var(--gold-foreground);
+  --color-ipl-orange: var(--ipl-orange);
+  --color-navy: var(--navy);
+  --color-navy-card: var(--navy-card);
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  --background: oklch(0.08 0.025 265);
+  --foreground: oklch(0.97 0 0);
+  --card: oklch(0.12 0.028 265);
+  --card-foreground: oklch(0.97 0 0);
+  --popover: oklch(0.12 0.028 265);
+  --popover-foreground: oklch(0.97 0 0);
+  --primary: oklch(0.84 0.17 87);
+  --primary-foreground: oklch(0.1 0 0);
+  --secondary: oklch(0.18 0.03 265);
+  --secondary-foreground: oklch(0.97 0 0);
+  --muted: oklch(0.18 0.03 265);
+  --muted-foreground: oklch(0.58 0.03 265);
+  --accent: oklch(0.68 0.18 35);
+  --accent-foreground: oklch(0.97 0 0);
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
+  --border: oklch(1 0 0 / 0.1);
+  --input: oklch(1 0 0 / 0.12);
+  --ring: oklch(0.84 0.17 87);
+  --chart-1: oklch(0.84 0.17 87);
+  --chart-2: oklch(0.68 0.18 35);
+  --chart-3: oklch(0.55 0.2 145);
+  --chart-4: oklch(0.6 0.2 200);
+  --chart-5: oklch(0.7 0.18 310);
   --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
-}
-
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  --sidebar: oklch(0.1 0.028 265);
+  --sidebar-foreground: oklch(0.97 0 0);
+  --sidebar-primary: oklch(0.84 0.17 87);
+  --sidebar-primary-foreground: oklch(0.1 0 0);
+  --sidebar-accent: oklch(0.18 0.03 265);
+  --sidebar-accent-foreground: oklch(0.97 0 0);
+  --sidebar-border: oklch(1 0 0 / 0.1);
+  --sidebar-ring: oklch(0.84 0.17 87);
+  --gold: oklch(0.84 0.17 87);
+  --gold-foreground: oklch(0.1 0 0);
+  --ipl-orange: oklch(0.68 0.18 35);
+  --navy: oklch(0.08 0.025 265);
+  --navy-card: oklch(0.12 0.028 265);
 }
 
 @layer base {
@@ -127,4 +103,98 @@
   html {
     @apply font-sans;
   }
+}
+
+/* IPL Auction specific styles */
+.gold-gradient {
+  background: linear-gradient(135deg, oklch(0.84 0.17 87), oklch(0.75 0.15 70), oklch(0.84 0.17 87));
+}
+
+.navy-gradient {
+  background: linear-gradient(180deg, oklch(0.08 0.025 265) 0%, oklch(0.06 0.02 265) 100%);
+}
+
+.card-glow-gold {
+  box-shadow: 0 0 0 1px oklch(0.84 0.17 87 / 0.3), 0 0 30px oklch(0.84 0.17 87 / 0.1);
+}
+
+.card-glow-green {
+  box-shadow: 0 0 0 2px oklch(0.55 0.2 145 / 0.6), 0 0 30px oklch(0.55 0.2 145 / 0.2);
+}
+
+.card-glow-orange {
+  box-shadow: 0 0 0 2px oklch(0.68 0.18 35 / 0.6), 0 0 30px oklch(0.68 0.18 35 / 0.2);
+}
+
+.bid-pulse {
+  animation: bidPulse 0.5s ease-out;
+}
+
+@keyframes bidPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.flash-text {
+  animation: flashIn 0.3s ease-out forwards;
+}
+
+@keyframes flashIn {
+  0% { transform: scale(0.5); opacity: 0; }
+  60% { transform: scale(1.1); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.sold-banner {
+  animation: soldIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes soldIn {
+  0% { transform: scale(0.3) rotate(-10deg); opacity: 0; }
+  100% { transform: scale(1) rotate(-3deg); opacity: 1; }
+}
+
+.timer-danger {
+  animation: timerDanger 0.5s ease-in-out infinite alternate;
+}
+
+@keyframes timerDanger {
+  0% { opacity: 1; }
+  100% { opacity: 0.5; }
+}
+
+.pool-badge {
+  background: linear-gradient(135deg, oklch(0.84 0.17 87 / 0.15), oklch(0.84 0.17 87 / 0.05));
+  border: 1px solid oklch(0.84 0.17 87 / 0.3);
+}
+
+.team-card-bidding {
+  background: linear-gradient(135deg, oklch(0.12 0.028 265), oklch(0.14 0.05 145));
+  box-shadow: 0 0 0 2px oklch(0.55 0.2 145 / 0.7), 0 8px 32px oklch(0.55 0.2 145 / 0.2);
+}
+
+.team-card-waiting {
+  background: linear-gradient(135deg, oklch(0.12 0.028 265), oklch(0.14 0.06 87));
+  box-shadow: 0 0 0 2px oklch(0.84 0.17 87 / 0.5), 0 8px 32px oklch(0.84 0.17 87 / 0.1);
+}
+
+.team-card-normal {
+  background: oklch(0.12 0.028 265);
+  box-shadow: 0 4px 16px oklch(0 0 0 / 0.3);
+}
+
+.team-card-my-team {
+  box-shadow: 0 0 0 2px oklch(0.84 0.17 87 / 0.8), 0 8px 32px oklch(0.84 0.17 87 / 0.2);
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: oklch(1 0 0 / 0.15);
+  border-radius: 2px;
 }
